@@ -1,0 +1,709 @@
+{
+  "NSAID": {
+    "atc": [
+      "M01A",
+      "N02BA01",
+      "M02AA"
+    ],
+    "codes": [
+      "10237",
+      "10255",
+      "1029",
+      "10636",
+      "140587",
+      "1425",
+      "16689",
+      "16695",
+      "1796",
+      "20890",
+      "232158",
+      "237162",
+      "24605",
+      "24608",
+      "2473",
+      "24830",
+      "257844",
+      "262307",
+      "278567",
+      "279950",
+      "307296",
+      "31448",
+      "32613",
+      "3355",
+      "35827",
+      "37790",
+      "38377",
+      "41493",
+      "4331",
+      "4502",
+      "4845",
+      "53694",
+      "5640",
+      "5781",
+      "6142",
+      "618442",
+      "7258",
+      "8160",
+      "8356"
+    ],
+    "ingredients": {
+      "10237": "sulindac",
+      "10255": "suprofen",
+      "1029": "apazone",
+      "10636": "tolmetin",
+      "140587": "celecoxib",
+      "1425": "benzydamine",
+      "16689": "aceclofenac",
+      "16695": "acemetacin",
+      "1796": "bufexamac",
+      "20890": "lornoxicam",
+      "232158": "rofecoxib",
+      "237162": "dexketoprofen",
+      "24605": "etodolac",
+      "24608": "etofenamate",
+      "2473": "chondroitin sulfates",
+      "24830": "fenbufen",
+      "257844": "mefenamate",
+      "262307": "felbinac",
+      "278567": "valdecoxib",
+      "279950": "parecoxib",
+      "307296": "etoricoxib",
+      "31448": "nabumetone",
+      "32613": "oxaprozin",
+      "3355": "diclofenac",
+      "35827": "ketorolac",
+      "37790": "tenoxicam",
+      "38377": "tolfenamic acid",
+      "41493": "meloxicam",
+      "4331": "fenoprofen",
+      "4502": "flurbiprofen",
+      "4845": "glucosamine",
+      "53694": "nimesulide",
+      "5640": "ibuprofen",
+      "5781": "indomethacin",
+      "6142": "ketoprofen",
+      "618442": "tiaprofenate",
+      "7258": "naproxen",
+      "8160": "phenylbutazone",
+      "8356": "piroxicam"
+    }
+  },
+  "ACEI": {
+    "atc": [
+      "C09A",
+      "C09B"
+    ],
+    "codes": [
+      "18867",
+      "1998",
+      "21102",
+      "29046",
+      "30131",
+      "35208",
+      "35296",
+      "3827",
+      "38454",
+      "39990",
+      "50166",
+      "54552",
+      "60245"
+    ],
+    "ingredients": {
+      "18867": "benazepril",
+      "1998": "captopril",
+      "21102": "cilazapril",
+      "29046": "lisinopril",
+      "30131": "moexipril",
+      "35208": "quinapril",
+      "35296": "ramipril",
+      "3827": "enalapril",
+      "38454": "trandolapril",
+      "39990": "zofenopril",
+      "50166": "fosinopril",
+      "54552": "perindopril",
+      "60245": "imidapril"
+    }
+  },
+  "ARB": {
+    "atc": [
+      "C09C",
+      "C09D"
+    ],
+    "codes": [
+      "1091643",
+      "1656328",
+      "214354",
+      "321064",
+      "52175",
+      "69749",
+      "73494",
+      "83515",
+      "83818"
+    ],
+    "ingredients": {
+      "1091643": "azilsartan",
+      "1656328": "sacubitril",
+      "214354": "candesartan",
+      "321064": "olmesartan",
+      "52175": "losartan",
+      "69749": "valsartan",
+      "73494": "telmisartan",
+      "83515": "eprosartan",
+      "83818": "irbesartan"
+    }
+  },
+  "LOOP_DIURETIC": {
+    "atc": [
+      "C03C",
+      "C03EB"
+    ],
+    "codes": [
+      "1808",
+      "38413",
+      "4603",
+      "62349"
+    ],
+    "ingredients": {
+      "1808": "bumetanide",
+      "38413": "torsemide",
+      "4603": "furosemide",
+      "62349": "ethacrynate"
+    }
+  },
+  "THIAZIDE": {
+    "atc": [
+      "C03A",
+      "C03EA"
+    ],
+    "codes": [
+      "10772",
+      "1369",
+      "2396",
+      "3000",
+      "5487",
+      "5495",
+      "6860",
+      "8565",
+      "8588"
+    ],
+    "ingredients": {
+      "10772": "trichlormethiazide",
+      "1369": "bendroflumethiazide",
+      "2396": "chlorothiazide",
+      "3000": "cyclopenthiazide",
+      "5487": "hydrochlorothiazide",
+      "5495": "hydroflumethiazide",
+      "6860": "methyclothiazide",
+      "8565": "polythiazide",
+      "8588": "potassium"
+    }
+  },
+  "K_SPARING": {
+    "atc": [
+      "C03D"
+    ],
+    "codes": [
+      "10763",
+      "2562811",
+      "298869",
+      "644",
+      "9997"
+    ],
+    "ingredients": {
+      "10763": "triamterene",
+      "2562811": "finerenone",
+      "298869": "eplerenone",
+      "644": "amiloride",
+      "9997": "spironolactone"
+    }
+  },
+  "SGLT2": {
+    "atc": [
+      "A10BK"
+    ],
+    "codes": [
+      "1373458",
+      "1488564",
+      "1545653",
+      "1992672",
+      "2627044",
+      "2638675",
+      "OMOP5170634",
+      "OMOP5174738"
+    ],
+    "ingredients": {
+      "1373458": "canagliflozin",
+      "1488564": "dapagliflozin",
+      "1545653": "empagliflozin",
+      "1992672": "ertugliflozin",
+      "2627044": "bexagliflozin",
+      "2638675": "sotagliflozin",
+      "OMOP5170634": "SOTAGLIFLOZIN (deprecated 2024)",
+      "OMOP5174738": "BEXAGLIFLOZIN (deprecated 2023)"
+    }
+  },
+  "GLP1_RA": {
+    "atc": [
+      "A10BJ"
+    ],
+    "codes": [
+      "1440051",
+      "1534763",
+      "1551291",
+      "1991302",
+      "475968",
+      "60548"
+    ],
+    "ingredients": {
+      "1440051": "lixisenatide",
+      "1534763": "albiglutide",
+      "1551291": "dulaglutide",
+      "1991302": "semaglutide",
+      "475968": "liraglutide",
+      "60548": "exenatide"
+    }
+  },
+  "METFORMIN": {
+    "atc": [
+      "A10BA"
+    ],
+    "codes": [
+      "6809"
+    ],
+    "ingredients": {
+      "6809": "metformin"
+    }
+  },
+  "STATIN": {
+    "atc": [
+      "C10AA"
+    ],
+    "codes": [
+      "221072",
+      "301542",
+      "36567",
+      "41127",
+      "42463",
+      "596723",
+      "6472",
+      "83367",
+      "861634"
+    ],
+    "ingredients": {
+      "221072": "Cerivastatin sodium (deprecated 2017)",
+      "301542": "rosuvastatin",
+      "36567": "simvastatin",
+      "41127": "fluvastatin",
+      "42463": "pravastatin",
+      "596723": "cerivastatin",
+      "6472": "lovastatin",
+      "83367": "atorvastatin",
+      "861634": "pitavastatin"
+    }
+  },
+  "BETA_BLOCKER": {
+    "atc": [
+      "C07"
+    ],
+    "codes": [
+      "10600",
+      "1202",
+      "149",
+      "1520",
+      "19484",
+      "20352",
+      "20498",
+      "2116",
+      "2712070",
+      "31555",
+      "49737",
+      "6185",
+      "6918",
+      "7226",
+      "7801",
+      "7973",
+      "8332",
+      "8787",
+      "9947"
+    ],
+    "ingredients": {
+      "10600": "timolol",
+      "1202": "atenolol",
+      "149": "acebutolol",
+      "1520": "betaxolol",
+      "19484": "bisoprolol",
+      "20352": "carvedilol",
+      "20498": "celiprolol",
+      "2116": "carteolol",
+      "2712070": "landiolol",
+      "31555": "nebivolol",
+      "49737": "esmolol",
+      "6185": "labetalol",
+      "6918": "metoprolol",
+      "7226": "nadolol",
+      "7801": "oxprenolol",
+      "7973": "penbutolol",
+      "8332": "pindolol",
+      "8787": "propranolol",
+      "9947": "sotalol"
+    }
+  },
+  "CCB": {
+    "atc": [
+      "C08"
+    ],
+    "codes": [
+      "11170",
+      "135056",
+      "1436",
+      "17767",
+      "233603",
+      "2376944",
+      "28382",
+      "29275",
+      "33910",
+      "3443",
+      "4316",
+      "7396",
+      "7417",
+      "7426",
+      "7435",
+      "7441",
+      "8050"
+    ],
+    "ingredients": {
+      "11170": "verapamil",
+      "135056": "lercanidipine",
+      "1436": "bepridil",
+      "17767": "amlodipine",
+      "233603": "clevidipine",
+      "2376944": "levamlodipine",
+      "28382": "lacidipine",
+      "29275": "manidipine",
+      "33910": "isradipine",
+      "3443": "diltiazem",
+      "4316": "felodipine",
+      "7396": "nicardipine",
+      "7417": "nifedipine",
+      "7426": "nimodipine",
+      "7435": "nisoldipine",
+      "7441": "nitrendipine",
+      "8050": "perhexiline"
+    }
+  },
+  "MRA": {
+    "atc": [
+      "C03DA"
+    ],
+    "codes": [
+      "2562811",
+      "298869",
+      "9997"
+    ],
+    "ingredients": {
+      "2562811": "finerenone",
+      "298869": "eplerenone",
+      "9997": "spironolactone"
+    }
+  },
+  "AMINOGLYCOSIDE": {
+    "atc": [
+      "J01G"
+    ],
+    "codes": [
+      "10109",
+      "10627",
+      "1596450",
+      "2049549",
+      "2059180",
+      "6099",
+      "641",
+      "7299",
+      "7337"
+    ],
+    "ingredients": {
+      "10109": "streptomycin",
+      "10627": "tobramycin",
+      "1596450": "gentamicin",
+      "2049549": "plazomicin",
+      "2059180": "amikacin liposomal (deprecated 2020)",
+      "6099": "kanamycin",
+      "641": "amikacin",
+      "7299": "neomycin",
+      "7337": "netilmicin"
+    }
+  },
+  "GLYCOPEPTIDE": {
+    "atc": [
+      "J01XA"
+    ],
+    "codes": [
+      "11124",
+      "1539239",
+      "1547611",
+      "473837",
+      "57021"
+    ],
+    "ingredients": {
+      "11124": "vancomycin",
+      "1539239": "dalbavancin",
+      "1547611": "oritavancin",
+      "473837": "telavancin",
+      "57021": "teicoplanin"
+    }
+  },
+  "PPI": {
+    "atc": [
+      "A02BC"
+    ],
+    "codes": [
+      "114979",
+      "17128",
+      "2604577",
+      "283742",
+      "40790",
+      "7646",
+      "816346",
+      "OMOP5167331"
+    ],
+    "ingredients": {
+      "114979": "rabeprazole",
+      "17128": "lansoprazole",
+      "2604577": "vonoprazan",
+      "283742": "esomeprazole",
+      "40790": "pantoprazole",
+      "7646": "omeprazole",
+      "816346": "dexlansoprazole",
+      "OMOP5167331": "VONOPRAZAN (deprecated 2023)"
+    }
+  },
+  "CALCINEURIN_INH": {
+    "atc": [
+      "L04AD"
+    ],
+    "codes": [
+      "2475166",
+      "3008",
+      "42316"
+    ],
+    "ingredients": {
+      "2475166": "voclosporin",
+      "3008": "cyclosporine",
+      "42316": "tacrolimus"
+    }
+  },
+  "PLATINUM_CHEMO": {
+    "atc": [
+      "L01XA"
+    ],
+    "codes": [
+      "2555",
+      "32592",
+      "40048",
+      "5657",
+      "6851"
+    ],
+    "ingredients": {
+      "2555": "cisplatin",
+      "32592": "oxaliplatin",
+      "40048": "carboplatin",
+      "5657": "ifosfamide",
+      "6851": "methotrexate"
+    }
+  },
+  "ANTIVIRAL_NEPHRO": {
+    "atc": [
+      "J05AB"
+    ],
+    "codes": [
+      "11194",
+      "117466",
+      "2284718",
+      "2587901",
+      "2599518",
+      "275891",
+      "281",
+      "33562",
+      "4678",
+      "5653",
+      "59839",
+      "68099",
+      "73645",
+      "83171",
+      "OMOP4873974"
+    ],
+    "ingredients": {
+      "11194": "vidarabine",
+      "117466": "tenofovir",
+      "2284718": "remdesivir",
+      "2587901": "molnupiravir",
+      "2599518": "brincidofovir",
+      "275891": "valganciclovir",
+      "281": "acyclovir",
+      "33562": "foscarnet",
+      "4678": "ganciclovir",
+      "5653": "idoxuridine",
+      "59839": "penciclovir",
+      "68099": "famciclovir",
+      "73645": "valacyclovir",
+      "83171": "cidofovir",
+      "OMOP4873974": "Remdesivir (deprecated 2020)"
+    }
+  },
+  "RAAS": {
+    "atc": [
+      "C09A",
+      "C09B",
+      "C09C",
+      "C09D"
+    ],
+    "composed_of": [
+      "ACEI",
+      "ARB"
+    ],
+    "codes": [
+      "1091643",
+      "1656328",
+      "18867",
+      "1998",
+      "21102",
+      "214354",
+      "29046",
+      "30131",
+      "321064",
+      "35208",
+      "35296",
+      "3827",
+      "38454",
+      "39990",
+      "50166",
+      "52175",
+      "54552",
+      "60245",
+      "69749",
+      "73494",
+      "83515",
+      "83818"
+    ],
+    "ingredients": {
+      "1091643": "azilsartan",
+      "1656328": "sacubitril",
+      "18867": "benazepril",
+      "1998": "captopril",
+      "21102": "cilazapril",
+      "214354": "candesartan",
+      "29046": "lisinopril",
+      "30131": "moexipril",
+      "321064": "olmesartan",
+      "35208": "quinapril",
+      "35296": "ramipril",
+      "3827": "enalapril",
+      "38454": "trandolapril",
+      "39990": "zofenopril",
+      "50166": "fosinopril",
+      "52175": "losartan",
+      "54552": "perindopril",
+      "60245": "imidapril",
+      "69749": "valsartan",
+      "73494": "telmisartan",
+      "83515": "eprosartan",
+      "83818": "irbesartan"
+    }
+  },
+  "DIURETIC": {
+    "atc": [
+      "C03C",
+      "C03EB",
+      "C03A",
+      "C03EA",
+      "C03D"
+    ],
+    "composed_of": [
+      "LOOP_DIURETIC",
+      "THIAZIDE",
+      "K_SPARING"
+    ],
+    "codes": [
+      "10763",
+      "10772",
+      "1369",
+      "1808",
+      "2396",
+      "2562811",
+      "298869",
+      "3000",
+      "38413",
+      "4603",
+      "5487",
+      "5495",
+      "62349",
+      "644",
+      "6860",
+      "8565",
+      "8588",
+      "9997"
+    ],
+    "ingredients": {
+      "10763": "triamterene",
+      "10772": "trichlormethiazide",
+      "1369": "bendroflumethiazide",
+      "1808": "bumetanide",
+      "2396": "chlorothiazide",
+      "2562811": "finerenone",
+      "298869": "eplerenone",
+      "3000": "cyclopenthiazide",
+      "38413": "torsemide",
+      "4603": "furosemide",
+      "5487": "hydrochlorothiazide",
+      "5495": "hydroflumethiazide",
+      "62349": "ethacrynate",
+      "644": "amiloride",
+      "6860": "methyclothiazide",
+      "8565": "polythiazide",
+      "8588": "potassium",
+      "9997": "spironolactone"
+    }
+  },
+  "NEPHROTOXIC_ABX": {
+    "atc": [
+      "J01G",
+      "J01XA"
+    ],
+    "composed_of": [
+      "AMINOGLYCOSIDE",
+      "GLYCOPEPTIDE"
+    ],
+    "codes": [
+      "10109",
+      "10627",
+      "11124",
+      "1539239",
+      "1547611",
+      "1596450",
+      "2049549",
+      "2059180",
+      "473837",
+      "57021",
+      "6099",
+      "641",
+      "7299",
+      "7337"
+    ],
+    "ingredients": {
+      "10109": "streptomycin",
+      "10627": "tobramycin",
+      "11124": "vancomycin",
+      "1539239": "dalbavancin",
+      "1547611": "oritavancin",
+      "1596450": "gentamicin",
+      "2049549": "plazomicin",
+      "2059180": "amikacin liposomal (deprecated 2020)",
+      "473837": "telavancin",
+      "57021": "teicoplanin",
+      "6099": "kanamycin",
+      "641": "amikacin",
+      "7299": "neomycin",
+      "7337": "netilmicin"
+    }
+  }
+}

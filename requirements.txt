@@ -1,0 +1,8 @@
+# Versions used for the analyses in the paper (Python 3.11).
+# PyTorch was installed from the CUDA 12.8 wheel index: see scripts/aki_ddi/cluster/setup_torch.sh.
+numpy==2.4.6
+pandas==3.0.6
+pyarrow>=14
+scipy==1.17.1
+scikit-learn==1.9.1
+torch==2.11.0
