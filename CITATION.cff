@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ADDIT: a transformer-based causal screen of drug-drug interactions after acute kidney injury"
+type: software
+authors:
+  - family-names: Pande
+    given-names: Kalyani
+    affiliation: "Department of Biomedical Informatics, Stony Brook University"
+  - family-names: Yang
+    given-names: Evan
+    affiliation: "Department of Biomedical Informatics, Stony Brook University"
+  - family-names: Yurovsky
+    given-names: Alisa
+    affiliation: "Department of Biomedical Informatics, Stony Brook University"
+  - family-names: Ma
+    given-names: Tengfei
+    affiliation: "Department of Biomedical Informatics, Stony Brook University"
+license: MIT
+repository-code: "https://github.com/kalyanipande8/addit"
+version: 1.0.0
+keywords:
+  - drug-drug interactions
+  - acute kidney injury
+  - causal inference
+  - transformer
+  - electronic health records
