@@ -30,3 +30,7 @@ pip install -r requirements.txt
 ```
 
 The tests in `scripts/aki_ddi/test_*.py` run on simulated data and need no patient records.
+
+## License
+
+MIT; see `LICENSE`.
